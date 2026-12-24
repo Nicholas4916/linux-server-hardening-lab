@@ -111,6 +111,42 @@ Configured UFW firewall rules to:
 - Patch Management
 - System Monitoring
 - Technical Troubleshooting
+  
+
+## Implementation Screenshots
+
+### System Configuration
+![System Configuration](screenshots/01-system-configuration.png)
+
+### System Updates
+![System Updates](screenshots/02-system-updates.png)
+
+### Departmental Security Groups
+![Security Groups](screenshots/03-department-security-groups.png)
+
+### User and Group Management
+![User Management](screenshots/04-user-and-group-management.png)
+
+### Directory Permissions
+![Directory Permissions](screenshots/05-department-directory-permissions.png)
+
+### Access Control Validation
+![Access Control](screenshots/06-access-control-validation.png)
+
+### OpenSSH Service
+![OpenSSH Status](screenshots/07-openssh-service-status.png)
+
+### SSH Key Authentication
+![SSH Authentication](screenshots/10-ssh-key-authentication.png)
+
+### SSH Security Hardening
+![SSH Hardening](screenshots/11-ssh-security-hardening.png)
+
+### Firewall Configuration
+![Firewall Configuration](screenshots/12-firewall-configuration.png)
+
+### Service and Security Monitoring
+![Security Monitoring](screenshots/13-service-and-security-monitoring.png)
 
 ## Conclusion
 
